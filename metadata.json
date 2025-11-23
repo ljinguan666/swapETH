@@ -1,0 +1,5 @@
+{
+  "name": "CryptoGuide AI",
+  "description": "An intelligent cryptocurrency trading assistant that provides real-time market analysis, buy/sell signals, and technical insights powered by Gemini 2.5.",
+  "requestFramePermissions": []
+}
